@@ -202,7 +202,22 @@ Boolean logical operators are used to perform logical operations with bool (true
 
 ##Logical Negation Operator !
 
-The logical negation operator will give the negation of the boolean operand it is attached to.
+The negation operator will give the negation of the boolean operand it is attached to.
+
+###Example
+
+bool passed = false;
+
+Console.WriteLine(!passed);  // output: True
+
+Console.WriteLine(!true);    // output: False
+
+Another way of thinking of the negation operand is as if one were attaching the word NOT to an operand. For example, !true is the same as NOTtrue. If something is not true, then it must be false, therefore !true = false.
+
+##Logical AND operator &
+
+The AND operator is used to compute/compute the boolean status of its operands.
 
 Example 1
+
 
