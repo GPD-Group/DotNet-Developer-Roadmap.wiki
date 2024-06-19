@@ -125,7 +125,7 @@ When dividing integer variables, the results will be rounded towards zero unless
 
 **4**    (because it was divided by an int it rounded 4.5 towards zero, so 4)
 
-**4.5**     (since a double was used to divide instead of an int the value stays at 4)
+**4.5**     (since a double was used to divide instead of an int, the value stays at 4)
 
 **-----------------------------**
 
@@ -189,3 +189,20 @@ Using the increment operator as a prefix will increase the variable's value _bef
 **Console.WriteLine(--i); // output: 2**    (The value is subtracted from first, then read afterwards)
 
 **Console.WriteLine(i);   // output: 2**
+
+To learn more about C# Arithmetic Operators, visit the Microsoft Learn page here:
+
+[https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators)
+
+
+
+# Boolean Logical Operators
+
+Boolean logical operators are used to perform logical operations with bool (true or false) operands. These are commonly used in conditional statements that are checking whether one or more conditions are true in order for a specified event to take place.
+
+##Logical Negation Operator !
+
+The logical negation operator will give the negation of the boolean operand it is attached to.
+
+Example 1
+
