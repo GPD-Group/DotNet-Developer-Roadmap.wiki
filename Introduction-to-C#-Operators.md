@@ -140,3 +140,52 @@ When dividing double/decimal/float variables, the results will be equal to the q
 **0.2674418**
 
 **-----------------------------**
+
+## The ++ (Increment) operator
+
+The increment operator will increase the value of an integral variable by exactly 1. There are two ways the increment operator can be used on an integer, with those being as a prefix or as a postfix.
+
+Using the increment operator as a postfix will increase the variable's value _after_ it has been used or read.
+
+### Example 1
+int i = 3;
+**Console.WriteLine(i);   // output: 3**
+**Console.WriteLine(i++); // output: 3**    (The value is read first, then added to afterwards)
+**Console.WriteLine(i);   // output: 4**
+
+Using the increment operator as a prefix will increase the variable's value _before_ it is used or read.
+
+### Example 2
+int i = 3;
+**Console.WriteLine(i);   // output: 3**
+**Console.WriteLine(++i); // output: 4**    (The value is added to first, then read afterwards)
+**Console.WriteLine(i);   // output: 4**
+
+
+## The -- (Decrement) operator
+
+The decrement operator will decrease the value of an integral variable by exactly 1. There are two ways the decrement operator can be used on an integer, with those being as a prefix or as a postfix.
+
+Using the increment operator as a postfix will increase the variable's value _after_ it has been used or read.
+
+### Example 1
+
+**int i = 3;**
+
+**Console.WriteLine(i);   // output: 3**
+
+**Console.WriteLine(i--); // output: 3**    (The value is read first, then subtracted from afterwards)
+
+**Console.WriteLine(i);   // output: 2**
+
+Using the increment operator as a prefix will increase the variable's value _before_ it is used or read.
+
+### Example 2
+
+**int i = 3;**
+
+**Console.WriteLine(i);   // output: 3**
+
+**Console.WriteLine(--i); // output: 2**    (The value is subtracted from first, then read afterwards)
+
+**Console.WriteLine(i);   // output: 2**
