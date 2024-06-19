@@ -1,15 +1,15 @@
 Operators are used to perform operations on variables. There are different types of operators, such as arithmetic operators, comparison operators, boolean operators, equality operators, and more. This article will the basics for each of these different types of operators.
 
 
-## Arithmetic Operators
+# Arithmetic Operators
 
 These types of operators are mainly used for numeric variable types like int, long, double, etc. Different integral types can also be performed on using arithmetic operators, however they are converted to integers to do so (examples include byte, char, short, etc.). While arithmetic operators are mainly used with integral type variables, there are instances where they can be used on other types of variables. One example is combining two strings together with the + operator. We will now go into detail on some of the different types of Arithmetic operators.
 
-### The + (Addition) operator
+## The + (Addition) operator
 
 The addition operator is used to add variables together. See below examples:
 
-Example 1
+### Example 1
 
 **int number = 1+2;**
 
@@ -19,7 +19,9 @@ Example 1
 
 **3**
 
-Example 2
+**------------------------------**
+
+### Example 2
 
 **int number = 3;**
 
@@ -31,11 +33,13 @@ Example 2
 
 **7**
 
-### The - (Subtraction) operator
+**------------------------------**
+
+## The - (Subtraction) operator
 
 The subtraction operator subtracts the value of variables.
 
-Example 1
+### Example 1
 
 **int number = 3-1;**
 
@@ -45,7 +49,9 @@ Example 1
 
 **2**
 
-Example 2
+**-----------------------------**
+
+### Example 2
 
 **int number = 3;**
 
@@ -54,17 +60,83 @@ Example 2
 **last_number = other_number - number**
 
 **Console.WriteLine(last_number);**
+
 **Console.WriteLine(other_number-number);**
 
 -----------Result-----------
 
 **0**
+
 **0**
 
-### The * (Multiplication) operator
+**----------------------------**
 
-The subtraction operator multiplies the value of variables.
+## The * (Multiplication) operator
 
-Example 1
+**The subtraction operator multiplies the value of variables.**
 
+### Example
 
+**int number = 4;**
+
+**int other_number = 4;**
+
+**Console.WriteLine(number*other_number);**
+
+**-----------Result-----------**
+
+**16**
+
+**-----------------------------**
+
+## The / (Division) operator
+
+**The subtraction operator multiplies the value of variables.**
+
+### Example 1
+
+**int number = 4;**
+
+**int other_number = 4;**
+
+**Console.WriteLine(number/other_number);**
+
+**-----------Result-----------**
+
+**1**
+
+**-----------------------------**
+
+When dividing integer variables, the results will be rounded towards zero unless a float, decimal, or double type is used to divide it.
+
+### Example 2
+
+**int number = 9;**
+
+**int other_number = 2;**
+
+**double other_number_double = 2.0;
+
+**Console.WriteLine(number/other_number);**
+
+**Console.WriteLine(number/other_number_double);**
+
+**-----------Result-----------**
+
+**4**    (because it was divided by an int it rounded 4.5 towards zero, so 4)
+
+**4.5**     (since a double was used to divide instead of an int the value stays at 4)
+
+**-----------------------------**
+
+When dividing double/decimal/float variables, the results will be equal to the quotient of the two variables.
+
+### Example 2
+
+**Console.WriteLine(2.3f/8.6f);**          (The f after the number indicates that it is a float value).
+
+**-----------Result-----------**
+
+**0.2674418**
+
+**-----------------------------**
