@@ -6,16 +6,21 @@ Classes are a way to allow users to make "blueprints" for their own datatypes to
 
 # Class Members and Permissions  
 
+## Members and Access Modifiers 
+
 Classes themselves & class members (the various variables and functions that belong to the class) have access modifiers which restrict the scopes that can use the classes and class members respectively.
 
 Classes within a namespace can have two different types of access modifiers, public and internal. Public classes can be instantiated and used in any scope while internal classes are limited to the assembly in which they were defined. 
 
 class members including nested classes and structs on the other hand have 6 different access modifiers; public, protected internal, protected, internal, private protected, or private.
 
-Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that 
+### Inheritance 
+Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes public and protected 
 
 Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
+
 
 # Supplementary Resources 
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/classes
 https://www.w3schools.com/cs/cs_classes.php
+https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance
