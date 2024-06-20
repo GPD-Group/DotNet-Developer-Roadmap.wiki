@@ -1,4 +1,4 @@
-Parameters act as a way of passing information for methods to use. Some different types of parameters include named, ref, out, optional, dynamic, value, and more.
+Parameters act as a way of passing information for methods to use. Some different types of parameters include named, ref, out, optional, dynamic, value, and more. Below are a couple parameter type explanations: 
 
 **Value parameters** are the most commonly used type of parameter, and are used to pass a value of a specified type in a specified order. For example:
 
@@ -73,3 +73,7 @@ Parameters act as a way of passing information for methods to use. Some differen
         addstr(s1: "Geeks", s2: "for", s3: "Geeks"); 
                      
     } 
+
+To read more about parameters, use the link below to access more resources on this topic:
+
+[https://www.geeksforgeeks.org/c-sharp-method-parameters/](https://www.geeksforgeeks.org/c-sharp-method-parameters/)
