@@ -14,8 +14,12 @@ Classes within a namespace can have two different types of access modifiers, pub
 
 class members including nested classes and structs on the other hand have 6 different access modifiers; public, protected internal, protected, internal, private protected, or private.
 
-### Inheritance 
-Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes public and protected 
+### Inheritance
+Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes members so long that they're not private. The class that inherits another class is called the child class, and the class being inherited is called the base class child classes can also be inherited creating a hierarchy.  Now that we have established or reinforced what inheritance can do in C# lets further review how we can specify the scope of your class members by using access modifiers 
+
+Notes: 
+Inherited members can be hidden or overwritten using the new keyword with a child class member which has the same name.
+C# classes can only Inherit one class 
 
 Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
 
