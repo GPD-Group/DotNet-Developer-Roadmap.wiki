@@ -4,6 +4,13 @@ Classes are the foundation of Object-Oriented Programming (OOP) with C# being an
 
 Classes are a way to allow users to make "blueprints" for their own datatypes to be used to represent various things usually real-world objects and things. These user defined data structures then can be instantiated to make an object which public attributes and methods (functions) can be accessed in other contexts (more on that later). This also allows polymorphism and overall organization.
 
+##Example:
+
+We might want to represent a person and use that structure over and over again this would be where a class could be used. You might want a simple class that has a name, age, height, weight, marital status or any other various attribute that people might posses relevant to you.  
+
+*ADD PICS*
+
+
 # Class Members and Permissions  
 
 ## Members and Access Modifiers 
@@ -15,13 +22,32 @@ Classes within a namespace can have two different types of access modifiers, pub
 class members including nested classes and structs on the other hand have 6 different access modifiers; public, protected internal, protected, internal, private protected, or private.
 
 ### Inheritance
-Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes members so long that they're not private. The class that inherits another class is called the child class, and the class being inherited is called the base class child classes can also be inherited creating a hierarchy.  Now that we have established or reinforced what inheritance can do in C# lets further review how we can specify the scope of your class members by using access modifiers 
+Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes members so long that they're not private. The class that inherits another class is called the child class, and the class being inherited is called the base class. Child classes can also be inherited creating a hierarchy. Now that we have established or reinforced what inheritance can do in C# lets further review how we can specify the scope of your class members by using access modifiers 
 
 Notes: 
 Inherited members can be hidden or overwritten using the new keyword with a child class member which has the same name.
 C# classes can only Inherit one class 
 
+###Public 
+Can be accessed in any assembly [(More on assemblies here)](https://learn.microsoft.com/en-us/dotnet/standard/assembly/)
+
+###Private
+Only code declared within the same class can use a private member
+
+###Protected
+*NOT DONE*
+
+###Private Protected
+*NOT DONE*
+
+####Internal 
+*NOT DONE*
+
+###Protected Internal  
+*NOT DONE*
+
 Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
+[More on keywords here. ](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)
 
 
 # Supplementary Resources 
