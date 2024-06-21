@@ -4,7 +4,7 @@ Classes are the foundation of Object-Oriented Programming (OOP) with C# being an
 
 Classes are a way to allow users to make "blueprints" for their own datatypes to be used to represent various things usually real-world objects and things. These user defined data structures then can be instantiated to make an object which public attributes and methods (functions) can be accessed in other contexts (more on that later). This also allows polymorphism and overall organization.
 
-##Example:
+## Example:
 
 We might want to represent a person and use that structure over and over again this would be where a class could be used. You might want a simple class that has a name, age, height, weight, marital status or any other various attribute that people might posses relevant to you.  
 
