@@ -113,25 +113,25 @@ Notes:
 Inherited members can be hidden or overwritten using the new keyword with a child class member which has the same name.
 C# classes can only Inherit one class 
 
-###Public 
+### Public 
 Can be accessed in any assembly [(More on assemblies here)](https://learn.microsoft.com/en-us/dotnet/standard/assembly/)
 
-###Private
+### Private
 Only code declared within the same class can use a private type or member
 
-###Protected
+### Protected
 Any code in the class or the derived classes can access protected types or members.
 
-###Private Protected
+### Private Protected
 Only code in the same assembly that's derived from this class can access private protected members. 
 
-####Internal 
+### Internal 
 Code in the same assembly can use an Internal type or member.
 
-###Protected Internal  
+### Protected Internal  
 in the same assembly *or* in a derived class 
 
-###File 
+### File 
 Only allows code within the same file to access the class, variable, or functions. (Only in C# versions 11 or later) 
 
 Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
