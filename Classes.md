@@ -107,35 +107,11 @@ Classes within a namespace can have two different types of access modifiers, pub
 class members including nested classes and structs on the other hand have 6 different access modifiers; public, protected internal, protected, internal, private protected, or private.
 
 ### Inheritance:
-Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes members so long that they're not private. The class that inherits another class is called the child class, and the class being inherited is called the base class. Child classes can also be inherited creating a hierarchy. Now that we have established or reinforced what inheritance can do in C# lets further review how we can specify the scope of your class members by using access modifiers 
+Before we dive further into access modifiers it's important to establish what inheritance is and does. When a class inherits from another class that class receives the base classes members so long that they're not private. The class that inherits another class is called the child class, and the class being inherited is called the base class. Child classes can also be inherited creating a hierarchy. Now that we have established or reinforced what inheritance can do in C# lets further review how we can specify the scope of your class members by using access modifiers (check out the access modifiers page)
 
 Notes: 
 Inherited members can be hidden or overwritten using the new keyword with a child class member which has the same name.
 C# classes can only Inherit one class 
-
-### Public: 
-Can be accessed in any assembly [(More on assemblies here)](https://learn.microsoft.com/en-us/dotnet/standard/assembly/)
-
-### Private:
-Only code declared within the same class can use a private type or member
-
-### Protected:
-Any code in the class or the derived classes can access protected types or members.
-
-### Private Protected:
-Only code in the same assembly that's derived from this class can access private protected members. 
-
-### Internal: 
-Code in the same assembly can use an Internal type or member.
-
-### Protected Internal:  
-in the same assembly *or* in a derived class 
-
-### File: 
-Only allows code within the same file to access the class, variable, or functions. (Only in C# versions 11 or later) 
-
-Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
-[More on keywords here. ](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)
 
 
 # Supplementary Resources 
