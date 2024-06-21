@@ -8,7 +8,92 @@ Classes are a way to allow users to make "blueprints" for their own datatypes to
 
 We might want to represent a person and use that structure over and over again this would be where a class could be used. You might want a simple class that has a name, age, height, weight, marital status or any other various attribute that people might posses relevant to you.  
 
-*ADD PICS*
+```cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.CompilerServices;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ClassExample
+{
+    public class Person
+    {
+        public Person() { }
+
+        public Person(string name, int age)
+        {
+            this.age = age;
+            this.name = name;
+        }
+        
+        public string name = string.Empty;
+        protected int age;
+
+        public void setAge(int age)
+        {
+            try
+            {
+                if (age < 0)
+                {
+                    age = 0;
+                }
+                else
+                {
+                    this.age = age;
+                }
+            }
+            catch (NullReferenceException)
+            {
+                Console.WriteLine("Invalid null param in set age method");
+            }
+        }
+    };
+
+
+    public class Student : Person
+    {
+        public Student() { }
+
+        public Student(string name, int age)
+        {
+            this.age = age;
+            this.name = name;
+        }
+
+        public Student(string name, int age, string schoolName)
+        {
+            this.age = age;
+            this.name = name;
+            this.schoolName = schoolName;
+        }
+
+        private string? schoolName;
+        
+        void setSchoolName()
+        {
+            this.schoolName = schoolName ?? string.Empty;
+        }
+
+    }
+}
+
+```
+
+Example of an object instance:
+```cs
+using ClassExample;
+using AnimalClasses;
+
+internal class Program
+{
+    private static void Main(string[] args)
+    {
+      var  student = new Student("John", 19, "STEM HS");
+    }
+}
+```
 
 
 # Class Members and Permissions  
@@ -32,19 +117,22 @@ C# classes can only Inherit one class
 Can be accessed in any assembly [(More on assemblies here)](https://learn.microsoft.com/en-us/dotnet/standard/assembly/)
 
 ###Private
-Only code declared within the same class can use a private member
+Only code declared within the same class can use a private type or member
 
 ###Protected
-*NOT DONE*
+Any code in the class or the derived classes can access protected types or members.
 
 ###Private Protected
-*NOT DONE*
+Only code in the same assembly that's derived from this class can access private protected members. 
 
 ####Internal 
-*NOT DONE*
+Code in the same assembly can use an Internal type or member.
 
 ###Protected Internal  
-*NOT DONE*
+in the same assembly *or* in a derived class 
+
+###File 
+Only allows code within the same file to access the class, variable, or functions. (Only in C# versions 11 or later) 
 
 Keywords like const, static, and read only can also be appended to class member declarations to further restrict and add to class member characteristics.
 [More on keywords here. ](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/)
