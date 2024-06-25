@@ -1,0 +1,3 @@
+NuGet is used to download packages and libraries for use in programs. Different NuGet packages can target and support different frameworks depending on their versions. When a NuGet package is found to have a vulnerability, the version containing said vulnerability is marked, so users know to choose a different version if possible.
+
+The NuGet package manager will mark a package as having an update available once its owner releases a new update. All packages can be selected and updated at once, but it is important to look at whether a given program will still function properly after all packages are updated. If not, it may be in the owner's best interest to roll back to an older update or update their program to be compatible with the newer packages. 
