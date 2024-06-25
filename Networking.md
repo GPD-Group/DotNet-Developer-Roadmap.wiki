@@ -1,0 +1,3 @@
+Networking is an integral part of any host-based communication that takes place during development. One common usage of networking in programming is accessing the database a program might use remotely or on the local network.
+
+Host based network communication involves using the host's IP address (ipv6 or ipv4) and a chosen port number to create a socket. This socket is used to communicate application data between hosts via packets. While this is greatly beneficial for programs to use, it can become a huge security risk if the application is not secured properly. 
