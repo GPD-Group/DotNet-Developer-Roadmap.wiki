@@ -6,7 +6,7 @@
            2.Value types live on the stack, Reference types live on the heap.
         C. Example code:
         
-        ```ruby
+        
         //Boxing
         int num = 23;
         //We box the Value type num to an object of data type Reference
@@ -31,7 +31,7 @@
         num = 1000;
         Console.WriteLine(num); //Prints 1000
         Console.WriteLine(number); //Prints 500
-        ```
+        
         
         D. Notes: 
            1. When trying to unbox from a reference type to a value type, if the reference type cannot be converted, it will throw an exception.
