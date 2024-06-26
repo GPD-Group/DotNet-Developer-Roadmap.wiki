@@ -1,9 +1,11 @@
 	A. What is it? 
 	   1. Boxing – Refers to converting a Value type to a Reference type.
            2. Unboxing – Refers to converting a Reference type to a Value type.
+
 	B. Background Information:
            1.There are 3 data Types in C#, Value, Reference and Pointer types.
            2.Value types live on the stack, Reference types live on the heap.
+
         C. Example code:
         
         
