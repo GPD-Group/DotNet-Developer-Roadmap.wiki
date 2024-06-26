@@ -7,7 +7,7 @@
 
 **Example Code:**
 
-```cs
+```csharp
 //Single-Dimensional Array
 int[] myInts = new int[2];
 //Multi-Dimensional Array – of size 2 dimensions and arrays of length 3
