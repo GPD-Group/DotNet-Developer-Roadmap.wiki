@@ -1,12 +1,12 @@
-	A. What is it? 
-	   1. Boxing – Refers to converting a Value type to a Reference type.
-           2. Unboxing – Refers to converting a Reference type to a Value type.
+**What is it?**
+  1. Boxing – Refers to converting a Value type to a Reference type.
+  2. Unboxing – Refers to converting a Reference type to a Value type.
 
-	B. Background Information:
-           1.There are 3 data Types in C#, Value, Reference and Pointer types.
-           2.Value types live on the stack, Reference types live on the heap.
+**Background Information:**
+  1. There are 3 data Types in C#, Value, Reference and Pointer types.
+  2. Value types live on the stack, Reference types live on the heap.
 
-        C. Example code:
+**Example code:**
         
         
     //Boxing
@@ -35,10 +35,10 @@
     Console.WriteLine(number); //Prints 500
         
         
-        D. Notes: 
-           1. When trying to unbox from a reference type to a value type, if the reference type cannot be converted, it will throw an exception.
-           2. Reference(s): https://www.geeksforgeeks.org/c-sharp-boxing-unboxing/
+**Notes:**
+  1. When trying to unbox from a reference type to a value type, if the reference type cannot be converted, it will throw an exception.
+  2. Reference(s): https://www.geeksforgeeks.org/c-sharp-boxing-unboxing/
 
-        E. When to use it?
-           1. ArrayList - expects its elements to be of type object, so if you wanted an ArrayList of type int, it would be boxing these values to Reference Type object behind the scenes.
-           2. This exists for old versions of .Net where there needed to be a way to convert from Value Type to Reference Type, and vice versa.
+**When to use it?**
+  1. ArrayList - expects its elements to be of type object, so if you wanted an ArrayList of type int, it would be boxing these values to Reference Type object behind the scenes.
+  2. This exists for old versions of .Net where there needed to be a way to convert from Value Type to Reference Type, and vice versa.
