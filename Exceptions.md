@@ -2,7 +2,7 @@ Exceptions are errors that appear when running code. The cause for these excepti
 
 
 
-```
+```cs
 static double SafeDivision(double x, double y)
     {
         if (y == 0)
