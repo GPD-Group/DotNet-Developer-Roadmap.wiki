@@ -18,10 +18,16 @@ public class Program
 {
 	public static void Main()
 	{
-		TestEvent e = new TestEvent();
-		SomeSubscriber s = new SomeSubscriber(e);
-		e.SetText("HI");
-		e.SetText("Bye");
+            //Example usage of Event and Subscriber using custom event with .Net EventHandler<T>
+	    TestEvent e = new TestEvent();
+	    SomeSubscriber s = new SomeSubscriber(e);
+	    e.SetText("HI");
+	    e.SetText("Bye");
+            //Example usage of Event and Subscriber using custom delegate
+            TestEventWithCustomDelegate te = new TestEventWithCustomDelegate();
+	    SomeSubscriberV2 s = new SomeSubscriberV2(te);
+            te.SetText("HI");
+	    te.SetText("Bye");
 	}
 }
 
