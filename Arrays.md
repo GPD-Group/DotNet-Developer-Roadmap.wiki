@@ -40,3 +40,10 @@
 	        Console.WriteLine(myJaggedArray[i][j]);	
 	    }
     } 
+
+**Notes**
+  1. Reference: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays
+  2. C# 12 (.Net 8) has array initializers for Jagged arrays, like:
+ 
+    int[][] = new int[2] { [0,1], [2,3,4] };
+
