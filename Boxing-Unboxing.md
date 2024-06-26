@@ -6,8 +6,8 @@
            2.Value types live on the stack, Reference types live on the heap.
         C. Example code:
 
-`//Boxing`
-`int num = 23;`
+        `//Boxing`
+        `int num = 23;`
 `//We box the Value type num to an object of data type Reference`
 `//The value of num is copied and stored as a reference type`
 `object number = num; `
