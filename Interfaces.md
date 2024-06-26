@@ -1,7 +1,7 @@
 An interface contains basic definitions for functions that need to still be defined in another class. Interfaces are useful because they allow a class to include behavior from multiple sources in one class. This is important since C# doesn't support multiple inheritance.
 
 
-```
+```cs
 interface IEquatable<T>
 {
     bool Equals(T obj);
@@ -10,7 +10,7 @@ interface IEquatable<T>
 ```
 Here using the interface keyword alongside the name of the interface (Equatable) defines the interface. The method Equals is declared, but it is not fully defined. It doesn't server any functional purpose until we define what Equals does. Equals is fully defined in the Car class below: 
 
-```
+```cs
 public class Car : IEquatable<Car> //Here we are interfacing with IEquatable
 {
 
