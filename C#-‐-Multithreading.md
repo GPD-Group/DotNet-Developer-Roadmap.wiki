@@ -1,6 +1,6 @@
 Multithreading is a way of running multiple processes asynchronously. This is beneficial if you want two or more lines of code to be executing at the same time, for example. This concept is used in most types of programming applications, whether that is a desktop app, web app, script, etc. To see an example of threading in action, if you hit Ctrl-Shift-Esc to open Task Manager, then click Performance, then CPU, you can see how many active threads are being used on your machine right now. Those are all different processes running at the same time in the background. Below is an example of a method being put into its own thread to run alongside the main thread:
 
-```
+```cs
 using System;
 using System.Threading;
  
