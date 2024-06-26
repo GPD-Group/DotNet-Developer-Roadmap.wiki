@@ -3,7 +3,7 @@
     2. Can be used as a statement to dispose of an object that implements IDisposable.
 
 **Example code:**
-
+```cs
     //import a namespace
     using System.IO;
     //a using statement to dispose of an object
@@ -12,7 +12,7 @@
         //Some code
     }
     //More code, at this point, ms has been disposed
-
+```
 **What is IDisposable?**
 
   “The primary use of the [IDisposable](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable) interface is to release unmanaged resources.
