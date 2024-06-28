@@ -38,3 +38,9 @@ while (true)
 
 client.Shutdown(SocketShutdown.Both);
 ```
+
+In the above example, the code is sending a message back and forth between two different clients. It is using the TCP protocol, but there are others that can be used as well. When it comes to simply transferring information, TCP and UDP are the main protocols used. 
+
+TCP is useful for making sure the whole message/transfer gets through. It does this by using sending SYN and ACK packets in the process called a "handshake" between two clients. Once it is confirmed that both clients have a good connection, data transfer begins.
+
+UDP is useful for sending data fast without ensuring all of it is received. Rather than establishing a confirmed connection using a handshake, UDP will start immediately firing data towards the host that requested from it without confirming there is a solid connection. This means not all the data will necessarily get through. 
