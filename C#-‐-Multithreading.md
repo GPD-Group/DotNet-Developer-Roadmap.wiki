@@ -68,4 +68,14 @@ Done
 ```
 
 
-Something important to note with applications using multithreading is that generally you will want to avoid trying to change the user interface from a thread other than main or the UI's own thread. Doing this will cause issues such as both threads trying to update values in the UI thread at the same time. It is possible to use an outside thread, but one must be careful as it is easy to cause errors.
+Something important to note with applications using multithreading is that generally you will want to avoid trying to _directly_ changing the user interface from a thread other than main or the UI's own thread. It is possible to use an outside thread by using Invoke, but one must be careful as it is easy to cause errors. The below code shows an example of using Invoke from a worker thread (worker threads are just threads that were created and are currently running/working)
+
+```cs
+// Running on the worker thread
+string newText = "abc";
+form.Label.Invoke((MethodInvoker)delegate {
+    // Running on the UI thread
+    form.Label.Text = newText;
+});
+// Back on the worker thread
+```
