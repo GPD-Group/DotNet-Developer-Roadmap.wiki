@@ -9,10 +9,10 @@ class Program
     static void Main()
     {
         // create a new thread
-        Thread t = new Thread(Worker);
+        Thread t = new Thread(Worker); //Creating a thread and assigning the method to it
  
         // start the thread
-        t.Start();
+        t.Start(); //Initializing the thread, objects and values can be passed into it if it requires them
  
         // do some other work in the main thread
         for (int i = 0; i < 10; i++)
@@ -66,3 +66,6 @@ Main thread doing some work
 Done
 
 ```
+
+
+Something important to note with applications using multithreading is that generally you will want to avoid trying to change the user interface from a thread other than main or the UI's own thread. Doing this will cause issues such as both threads trying to update values in the UI thread at the same time. It is possible to use an outside thread, but one must be careful as it is easy to cause errors.
