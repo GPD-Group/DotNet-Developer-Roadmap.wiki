@@ -14,6 +14,9 @@ https://en.wikipedia.org/wiki/Software_design_pattern
 link the design patterns here 
 
 Repository
+
 Creational 
+
 Structural 
+
 Behavioral 
