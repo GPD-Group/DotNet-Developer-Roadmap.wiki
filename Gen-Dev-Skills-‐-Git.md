@@ -25,6 +25,8 @@ Git CMD is simply windows command prompt lets you use all of the Git features th
 Git GUI is exactly what the name implies it's a graphical user interface to utilize git. It is pretty simple so if you want to use a GUI checkout apps like GitHub desktop.
   
 ![image](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/9cdece4e-1129-47f9-933b-664ac6817428)
+![image](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/d55c1a92-f1c2-4d61-b74f-73f8996259c3)
+
  
 
 ### supplementary resource(s):
