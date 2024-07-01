@@ -16,6 +16,6 @@
 [C# - Arrays](C#_Networking)
 [C# - Arrays](C#_Using_Keyword)
 [C# - Arrays](C#_Virtual_Keyword)
-[C# - Arrays](C#_Arrays)
-[C# - Arrays](C#_Arrays)
+[C# - Arrays](C#_Operators)
+[C# - Arrays](C#_Parameter_Types)
 [C# - Arrays](C#_Arrays)
