@@ -10,17 +10,17 @@
 
 [C# - Boxing\Unboxing](C#_Boxing\Unboxing)
 
-[C# - Arrays](C#_Casting)
+[C# - Casting](C#_Casting)
 
-[C# - Arrays](C#_Classes)
+[C# - Classes](C#_Classes)
 
-[C# - Arrays](C#_Collections)
+[C# - Collections](C#_Collections)
 
-[C# - Arrays](C#_Events\Delegates)
+[C# - Events\Delegates](C#_Events\Delegates)
 
-[C# - Arrays](C#_Exceptions)
+[C# - Exceptions](C#_Exceptions)
 
-[C# - Arrays](C#_Genarics)
+[C# - Generics](C#_Generics)
 
 [C# - Arrays](C#_Interfaces)
 
