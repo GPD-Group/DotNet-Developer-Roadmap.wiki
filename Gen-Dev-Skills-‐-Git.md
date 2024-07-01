@@ -31,4 +31,5 @@ Git GUI is exactly what the name implies it's a graphical user interface to util
 
 ### supplementary resource(s):
 The official git book: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+
 Stack overflow post on git software: https://stackoverflow.com/questions/45034549/difference-between-git-gui-git-bash-git-cmd
