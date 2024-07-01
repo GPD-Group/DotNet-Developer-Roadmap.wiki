@@ -25,7 +25,7 @@ Factory Method
 
 Adapter
 
-[Design Patterns](GDS_Facade)
+[Facade](GDS_Facade)
 
 Decorator
 
