@@ -1,37 +1,37 @@
 ## Table of Contents
 
-[Access Modifiers](C#_Access_Modifiers)
+[Access Modifiers](CSharp_Access_Modifiers)
 
-[Arrays](C#_Arrays)
+[Arrays](CSharp_Arrays)
 
-[Assemblies](C#_Assemblies)
+[Assemblies](CSharp_Assemblies)
 
-[Async\Await](C#_Async\Await)
+[Async\Await](CSharp_Async\Await)
 
-[Boxing\Unboxing](C#_Boxing\Unboxing)
+[Boxing\Unboxing](CSharp_Boxing\Unboxing)
 
-[Casting](C#_Casting)
+[Casting](CSharp_Casting)
 
-[Classes](C#_Classes)
+[Classes](CSharp_Classes)
 
-[Collections](C#_Collections)
+[Collections](CSharp_Collections)
 
-[Events\Delegates](C#_Events\Delegates)
+[Events\Delegates](CSharp_Events\Delegates)
 
-[Exceptions](C#_Exceptions)
+[Exceptions](CSharp_Exceptions)
 
-[Generics](C#_Generics)
+[Generics](CSharp_Generics)
 
-[Interfaces](C#_Interfaces)
+[Interfaces](CSharp_Interfaces)
 
-[Multithreading](C#_Multithreading)
+[Multithreading](CSharp_Multithreading)
 
-[Networking](C#_Networking)
+[Networking](CSharp_Networking)
 
-[Keyword](C#_Using_Keyword)
+[Keyword](CSharp_Using_Keyword)
 
-[Virtual Keyword](C#_Virtual_Keyword)
+[Virtual Keyword](CSharp_Virtual_Keyword)
 
-[Operators](C#_Operators)
+[Operators](CSharp_Operators)
 
-[Parameter Types](C#_Parameter_Types)
+[Parameter Types](CSharp_Parameter_Types)
