@@ -2,6 +2,8 @@
 
 Design patterns are blueprints of code "structure" that come in various forms, complexity, and granularity. These blueprints can be used to solve problems in terms of Object-Oriented Programming Design patterns is like a base class for many derived classes use to make unique patterns. 
 
+![1_M22DR3WPqbWXWidYIq2GwA](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/8e26dc25-a370-4143-a007-82eb35ef8dcf)
+
 # Resources
 
 https://refactoring.guru/design-patterns
