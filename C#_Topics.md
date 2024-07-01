@@ -22,16 +22,16 @@
 
 [C# - Generics](C#_Generics)
 
-[C# - Arrays](C#_Interfaces)
+[C# - Interfaces](C#_Interfaces)
 
-[C# - Arrays](C#_Multithreading)
+[C# - Multithreading](C#_Multithreading)
 
-[C# - Arrays](C#_Networking)
+[C# - Networking](C#_Networking)
 
-[C# - Arrays](C#_Using_Keyword)
+[C# - Keyword](C#_Using_Keyword)
 
-[C# - Arrays](C#_Virtual_Keyword)
+[C# - Virtual Keyword](C#_Virtual_Keyword)
 
-[C# - Arrays](C#_Operators)
+[C# - Operators](C#_Operators)
 
-[C# - Arrays](C#_Parameter_Types)
+[C# - Parameter Types](C#_Parameter_Types)
