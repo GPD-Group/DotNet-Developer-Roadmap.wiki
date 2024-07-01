@@ -12,18 +12,17 @@ GitHub is a developer platform (which you're using right now) that utilizes git 
 Git Bash, CMD, and the git GUI of these applications are ways to interface git commands even for dev platforms like GitHub. 
 
 ### Git Bash
+Git Bash emulates a bash environment on windows which allows for the use of git commands plus most [standard unix commands](https://ss64.com/bash/).
 
 ![image](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/86312069-927e-4676-b0d0-87380ecf41fa)
 
 ### Git CMD 
-Git CMD
+Git CMD is simply windows command prompt lets you use all of the Git features through command line.
 
 ![1067-02-06](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/079bfa32-8127-4810-a0ac-4395d148f3b8)
 
-
-
 ### Git GUI
-Git GUI is exactly what the name implies it's a graphical user interface to utilize git.
+Git GUI is exactly what the name implies it's a graphical user interface to utilize git. It is pretty simple so if you want to use a GUI checkout apps like GitHub desktop.
   
 ![image](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/9cdece4e-1129-47f9-933b-664ac6817428)
  
