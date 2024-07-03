@@ -11,7 +11,6 @@ In the below example, the adapting design pattern will be used to adapt a legacy
 1. Target Interface (Printer)
 The interface that the client code expects.
 
-C++
 
 ```cs
 // Target Interface
@@ -24,8 +23,6 @@ public:
 
 2. Adaptee (LegacyPrinter)
 The existing class with an incompatible interface.
-
-C++
 
 ```cs
 // Adaptee
@@ -40,8 +37,6 @@ public:
 
 3. Adapter (PrinterAdapter)
 The class that adapts the LegacyPrinter to the Printer interface.
-
-C++
 
 ```cs
 // Adapter
@@ -60,8 +55,6 @@ public:
 4. Client Code
 The code that interacts with the Printer interface.
 
-C++
-
 ```cs
 // Client Code
  
@@ -71,7 +64,6 @@ void clientCode(Printer& printer) {
 ```
 
 Complete Code for the above example:
-C++
 
 ```cs
 // Adapter Design Pattern Example Code
@@ -95,22 +87,22 @@ public:
 // Adapter
 class PrinterAdapter : public Printer {
 private:
-    LegacyPrinter legacyPrinter;
+    LegacyPrinter legacyPrinter; //creates the legacy printer object that needs adapted
  
 public:
-    void print() override {
-        legacyPrinter.printDocument();
+    void print() override { //The adapting happens here where the print method is overiden by the the printer adapter to use the older printDocument method from the legacy interface
+        legacyPrinter.printDocument(); 
     }
 };
  
 // Client Code
 void clientCode(Printer& printer) {
-    printer.print();
+    printer.print(); //calls print method from adapter
 }
  
 int main() {
     // Using the Adapter
-    PrinterAdapter adapter;
+    PrinterAdapter adapter; //Creates an adapter object
     clientCode(adapter);
  
     return 0;
