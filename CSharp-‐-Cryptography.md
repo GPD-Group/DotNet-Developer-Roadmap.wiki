@@ -12,7 +12,8 @@
 
 **How .Net Structures Cryptography Classes**
 
-The above types have a base abstract class and all reside in the namespace, **System.Security.Cryptography**:
+* The above types have a base abstract class and all reside in the namespace, **System.Security.Cryptography**
+* Each of the above types have different algorithms available inside the namespace, **System.Security.Cryptography**
 
 **SymmetricAlgorithm**
 
