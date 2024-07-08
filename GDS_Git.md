@@ -17,7 +17,7 @@ Git Bash emulates a bash environment on windows which allows for the use of git 
 ![image](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/86312069-927e-4676-b0d0-87380ecf41fa)
 
 ### Git CMD 
-Git CMD is simply windows command prompt lets you use all of the Git features through command line.
+Git CMD is simply windows command prompt whick lets you use all of the Git features through the command line.
 
 ![1067-02-06](https://github.com/GPD-Group/DotNet-Developer-Roadmap/assets/169684025/079bfa32-8127-4810-a0ac-4395d148f3b8)
 
