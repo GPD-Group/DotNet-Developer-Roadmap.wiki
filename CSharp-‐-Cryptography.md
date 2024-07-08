@@ -17,7 +17,7 @@
 
 **SymmetricAlgorithm** - base abstract class
 
-Types of Algorithms:
+**Types of Algorithms**:
 * Aes
 * DES
 * RC2
