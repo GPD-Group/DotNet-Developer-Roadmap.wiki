@@ -15,5 +15,7 @@
 The above types have a base abstract class and all reside in the namespace, **System.Security.Cryptography**:
 
 **SymmetricAlgorithm**
+
 **AsymmetricAlgorithm**
+
 **HashAlgorithm**
