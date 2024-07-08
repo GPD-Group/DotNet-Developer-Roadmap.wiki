@@ -43,3 +43,9 @@
 * SHA3_512
 * SHA384
 * SHA512
+
+**Cryptography Algorithms to Avoid due to insecurity**:
+* MD5 - subject to hash collision attacks
+* DES - contains a small key size, which could be brute-forced in less than a day.
+* RC2 - is susceptible to a related-key attack, where the attacker finds mathematical relationships between all key values.
+* [Reference](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca5351)
