@@ -4,6 +4,8 @@
 
 **Types of Cryptography**
 
- ** Symmetric Key Cryptography**
-  **Hash Functions**
-  **Asymmetric Key Cryptography**
+ **Symmetric Key Cryptography**
+
+ **Hash Functions**
+
+ **Asymmetric Key Cryptography**
