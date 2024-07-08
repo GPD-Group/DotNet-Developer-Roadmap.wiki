@@ -23,6 +23,11 @@
 * RC2
 * TripleDES
 
-**AsymmetricAlgorithm**
+**AsymmetricAlgorithm** - base abstract class
+
+**Types of Algorithms**:
+* DSA
+* ECAlgorithm
+* RSA
 
 **HashAlgorithm**
