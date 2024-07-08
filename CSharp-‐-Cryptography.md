@@ -36,7 +36,7 @@
 * KeyedHashAlgorithm
 * MD5 **(Unsafe)**
 * RIPEMD160
-* SHA1
+* SHA1 **(Unsafe)**
 * SHA256
 * SHA3_256
 * SHA3_384
@@ -46,6 +46,12 @@
 
 **Cryptography Algorithms to Avoid due to insecurity**:
 * MD5 - subject to hash collision attacks, options to use instead: hashes from the SHA-2 family **(SHA512, SHA384, SHA256)**.
+* SHA1 - subject to collision problems, optiosn to use instead: hashes from the SHA-2 family **(SHA512, SHA384, SHA256)**.
 * DES - contains a small key size, which could be brute-forced in less than a day, option to use instead: **Aes**.
 * RC2 - is susceptible to a related-key attack, where the attacker finds mathematical relationships between all key values, option to use instead: **Aes**.
 * [Reference](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca5351)
+
+**Overview of different Algorithms**:
+
+
+
