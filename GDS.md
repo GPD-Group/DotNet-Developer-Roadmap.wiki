@@ -23,7 +23,7 @@ Factory Method
 
 ### Structural
 
-Adapter
+[Adapter](GDS_Facade)
 
 [Facade](GDS_Facade)
 
