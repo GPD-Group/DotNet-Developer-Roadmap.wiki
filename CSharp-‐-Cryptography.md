@@ -30,4 +30,16 @@
 * ECAlgorithm
 * RSA
 
-**HashAlgorithm**
+**HashAlgorithm** - base abstract class
+
+**Types of Algorithms**:
+* KeyedHashAlgorithm
+* MD5
+* RIPEMD160
+* SHA1
+* SHA256
+* SHA3_256
+* SHA3_384
+* SHA3_512
+* SHA384
+* SHA512
