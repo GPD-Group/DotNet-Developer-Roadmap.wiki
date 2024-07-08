@@ -16,6 +16,10 @@
 * Each of the above types have different algorithms available inside the namespace, **System.Security.Cryptography**
 
 **SymmetricAlgorithm**
+* Aes
+* DES
+* RC2
+* TripleDES
 
 **AsymmetricAlgorithm**
 
