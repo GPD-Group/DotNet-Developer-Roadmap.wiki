@@ -16,6 +16,7 @@
 * Each of the above types have different algorithms available inside the namespace, **System.Security.Cryptography**
 
 **SymmetricAlgorithm** - base abstract class
+
 Types of Algorithms:
 * Aes
 * DES
