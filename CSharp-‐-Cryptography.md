@@ -1,2 +1,2 @@
 **What is it?**
-  A. **Cryptography** - __"Cryptography is a technique of securing communication by converting plain text into ciphertext. It involves various algorithms and protocols to ensure data confidentiality, integrity, authentication, and non-repudiation."
+  A. **Cryptography** - _"Cryptography is a technique of securing communication by converting plain text into ciphertext. It involves various algorithms and protocols to ensure data confidentiality, integrity, authentication, and non-repudiation."_
