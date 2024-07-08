@@ -19,8 +19,8 @@
 
 **Types of Algorithms**:
 * Aes
-* DES
-* RC2
+* DES (Unsafe)
+* RC2 (Unsafe)
 * TripleDES
 
 **AsymmetricAlgorithm** - base abstract class
@@ -34,7 +34,7 @@
 
 **Types of Algorithms**:
 * KeyedHashAlgorithm
-* MD5
+* MD5 (Unsafe)
 * RIPEMD160
 * SHA1
 * SHA256
