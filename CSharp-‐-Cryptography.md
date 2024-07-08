@@ -9,3 +9,11 @@
  **2. Hash Functions**
 
  **3. Asymmetric Key Cryptography**
+
+**How .Net Structures Cryptography Classes**
+
+The above types have a base abstract class and all reside in the namespace, **System.Security.Cryptography**:
+
+**SymmetricAlgorithm**
+**AsymmetricAlgorithm**
+**HashAlgorithm**
