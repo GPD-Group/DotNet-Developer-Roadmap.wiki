@@ -6,12 +6,12 @@ The layered architecture is a way of splitting the different working parts of a 
 
 Here we can see 6 different layers, but some of the layers are shown in their own tiers. In general all layers people use break down into 3 main layers: User Interface, Business Logic, and Data.
 
-The user interface is used to allow a user to interact with the program.
+The **user interface** layer is used to allow a user to interact with the program.
 
-The business logic is used to process the interactions sent by the user from the user interface and perform actions as needed.
+The **business logic** layer is used to process the interactions sent by the user from the user interface and perform actions as needed.
 
-The data layer stores information to be used by the business logic to store and retrieve data as the application needs it.
-
-
+The **data layer** layer stores information to be used by the business logic to store and retrieve data as the application needs it.
 
 
+This article gives some good insight into more details about the layered structural architecture:
+[https://www.indeed.com/career-advice/career-development/what-are-the-layers-in-software-architecture](https://www.indeed.com/career-advice/career-development/what-are-the-layers-in-software-architecture)
