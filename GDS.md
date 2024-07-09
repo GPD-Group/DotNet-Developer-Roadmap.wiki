@@ -45,7 +45,7 @@ Observer
 
 Microservices
 
-Layered
+[Layered](GDS_Layered)
 
 ## Architecture Patterns
 
