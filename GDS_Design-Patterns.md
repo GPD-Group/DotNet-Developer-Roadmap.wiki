@@ -14,26 +14,26 @@ Repository
 
 Creational
 
-    -Singleton
+    Singleton
 
-    -Factory Method 
+    Factory Method 
  
 Structural 
 
-    -Adapter
+    Adapter
 
-    -Facade
+    Facade
 
-    -Decorator
+    Decorator
 
-    -Proxy
+    Proxy
 
 Behavioral
 
-    -Command
+    Command
  
-    -Template Method
+    Template Method
 
-    -Strategy
+    Strategy
    
-    -Observer
+    Observer
