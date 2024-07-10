@@ -2,7 +2,7 @@
 
 ## General
 
-Git
+[Git](GDS_Git)
 
 Data Structures & Algorithms
 
