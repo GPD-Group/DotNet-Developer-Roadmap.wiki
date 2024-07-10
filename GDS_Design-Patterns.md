@@ -20,9 +20,9 @@ Creational
  
 Structural 
 
-    Adapter
+    [Adapter](GDS_Adapter)
 
-    Facade
+    [Facade](GDS_Facade)
 
     Decorator
 
