@@ -10,30 +10,31 @@ https://refactoring.guru/design-patterns
 https://en.wikipedia.org/wiki/Software_design_pattern
 
 # Wiki Links
-Repository
 
-Creational
+## Repository Design 
 
-    Singleton
+## Creational
 
-    Factory Method 
+Singleton
+
+Factory Method 
  
-Structural 
+## Structural 
 
-    [Adapter](GDS_Adapter)
+[Adapter](GDS_Adapter)
 
-    [Facade](GDS_Facade)
+[Facade](GDS_Facade)
 
-    Decorator
+Decorator
 
-    Proxy
+Proxy
 
-Behavioral
+## Behavioral
 
-    Command
+Command
  
-    Template Method
+Template Method
 
-    Strategy
+Strategy
    
-    Observer
+Observer
