@@ -10,13 +10,20 @@ https://refactoring.guru/design-patterns
 https://en.wikipedia.org/wiki/Software_design_pattern
 
 # Wiki Links
+*Repository
 
-link the design patterns here 
+*Creational
+    -Singleton
+    -Factory Method  
 
-Repository
+*Structural 
+    -Adapter
+    -Facade
+    -Decorator
+    -Proxy
 
-Creational 
-
-Structural 
-
-Behavioral 
+*Behavioral
+    -Command 
+    -Template Method
+    -Strategy   
+    -Observer
