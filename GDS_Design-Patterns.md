@@ -12,7 +12,7 @@ General information on design patterns:
 https://refactoring.guru/design-patterns
 https://en.wikipedia.org/wiki/Software_design_pattern
 
-A good interview but go to timestamp 12:00 to hear the rationale and thoughts behind universal design patterns:
+A great interview from the author of "clean code" and more go to timestamp 12:00 to hear the rationale and thoughts behind universal design patterns:
  
 https://www.youtube.com/watch?v=UBXXw2JSloo
 
