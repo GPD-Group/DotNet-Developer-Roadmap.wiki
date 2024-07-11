@@ -4,7 +4,15 @@ The decorator design pattern focuses on further abstracting functionality throug
 
 ![solution1-en](https://github.com/user-attachments/assets/4de4d768-2fc8-4626-9a5e-a6d4d4f00e21)
 
+The wrappers are supposed to essentially synchronize functionality by giving the aggregated or composed class all of the same methods making the front end that is exposed to users the same as if inheritance was used but with cleaner and easier to read code.
 
+![solution2](https://github.com/user-attachments/assets/37fd7a5c-cafd-498a-a7b1-df776e3ee61f)
+
+# Example Code
+
+## Aggregation 
+
+## Composition 
 
 # Resources 
 
