@@ -27,7 +27,7 @@ Factory Method
 
 [Facade](GDS_Facade)
 
-Decorator
+[Decorator](GDS_DecoratorDecorator)
 
 Proxy
 
