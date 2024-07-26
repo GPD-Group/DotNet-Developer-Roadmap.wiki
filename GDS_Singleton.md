@@ -1,0 +1,1 @@
+The Singleton Design pattern is a way of creating a SINGLE instance of a class that is to be used globally. This design pattern is used to prevent 
