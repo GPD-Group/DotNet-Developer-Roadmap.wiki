@@ -20,6 +20,5 @@ Cons:
 
 -It may be difficult to unit test the client code of the Singleton because many test frameworks rely on inheritance when producing mock objects. Since the constructor of the singleton class is private and overriding static methods is impossible in most languages, you will need to think of a creative way to mock the singleton. Or just don’t write the tests. Or don’t use the Singleton pattern.
 
-``cs
 
-``
+See the link below for a more detailed explanation with examples [here](https://refactoring.guru/design-patterns/singleton).
